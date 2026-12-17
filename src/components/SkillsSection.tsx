@@ -33,25 +33,24 @@ const skillCategories: SkillCategory[] = [
     accentColor: "from-sky-400 to-[#326789]",
     skills: [
       { name: "Meta Ads", tag: "Facebook & Instagram" },
-      { name: "Google Ads", tag: "Search & Display" },
       { name: "YouTube Ads", tag: "Video Campaigns" },
       { name: "Campaign Budgeting", tag: "Allocation & Scaling" },
       { name: "ROAS Optimization", tag: "High Returns" },
     ],
   },
   {
-    id: "seo",
-    title: "SEO & Organic Growth",
+    id: "smm",
+    title: "SMM & Organic Growth",
     icon: Search,
-    tagline: "Sustainable Search Visibility",
-    badge: "Organic Search",
+    tagline: "Sustainable Social Visibility",
+    badge: "Social Media",
     accentColor: "from-teal-400 to-emerald-600",
     skills: [
-      { name: "Keyword Research", tag: "Intent Mapping" },
-      { name: "On-Page SEO", tag: "Metadata & Content" },
-      { name: "Off-Page SEO", tag: "Authority Building" },
-      { name: "Local SEO", tag: "Google Business Profile" },
-      { name: "Backlink Strategies", tag: "Outreach & Quality" },
+      { name: "Content Strategy", tag: "Planning & Calendars" },
+      { name: "Instagram & Facebook", tag: "Reels & Posts" },
+      { name: "Community Management", tag: "Engagement & Replies" },
+      { name: "Social Analytics", tag: "Reach & Engagement" },
+      { name: "Trend Research", tag: "Hashtags & Topics" },
     ],
   },
   {
@@ -93,7 +92,7 @@ export default function SkillsSection() {
       : skillCategories.filter((c) => c.id === activeTab);
 
   return (
-    <section id="skills" className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="skills" className="relative py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
@@ -123,7 +122,7 @@ export default function SkillsSection() {
         </div>
 
         {/* Filter Pills */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-6">
           <button
             onClick={() => {
               setActiveTab("all");
@@ -156,7 +155,7 @@ export default function SkillsSection() {
         </div>
 
         {/* Categories Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {filteredCategories.map((category, idx) => {
             const Icon = category.icon;
             return (
@@ -223,7 +222,7 @@ export default function SkillsSection() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="mt-16 p-8 sm:p-10 rounded-[36px] glass-card border border-white/95 shadow-xl relative overflow-hidden"
+          className="mt-8 p-6 sm:p-8 rounded-[32px] glass-card border border-white/95 shadow-xl relative overflow-hidden"
         >
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
             <div>
@@ -257,7 +256,7 @@ export default function SkillsSection() {
               {
                 step: "03",
                 title: "Funnel & Indexing",
-                desc: "High-converting landing page structure, on-page SEO metadata, and clear patient booking paths.",
+                desc: "High-converting landing page structure, social media integration, and clear patient booking paths.",
                 pill: "Execution",
               },
               {

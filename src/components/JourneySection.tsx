@@ -29,9 +29,9 @@ const responsibilities = [
   },
   {
     icon: BarChart,
-    title: "SEO & Keyword Optimization",
-    description: "Implemented on-page SEO and structured keyword strategies to rank high-value treatment services organically.",
-    badge: "Organic Growth",
+    title: "SMM & Content Optimization",
+    description: "Implemented social media marketing and structured content strategies to grow high-value treatment services organically.",
+    badge: "Social Growth",
   },
   {
     icon: BarChart,
@@ -55,10 +55,10 @@ const responsibilities = [
 
 export default function JourneySection() {
   return (
-    <section id="journey" className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="journey" className="relative py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -117,7 +117,7 @@ export default function JourneySection() {
               <div className="flex flex-wrap md:flex-col items-start md:items-end gap-2.5">
                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white text-[#243B53] text-xs font-semibold shadow-sm border border-sky-100">
                   <Calendar className="w-3.5 h-3.5 text-[#326789]" />
-                  January 2026 – Present
+                  January 2026 – Dec 10, 2026
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EAF6FF] text-[#326789] text-xs font-semibold border border-sky-200">
                   <MapPin className="w-3.5 h-3.5 text-sky-600" />

@@ -1,13 +1,11 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import React, { useEffect, useRef, useState } from "react";
 
 export default function CustomCursor() {
-  const [position, setPosition] = useState({ x: -100, y: -100 });
-  const [trailingPos, setTrailingPos] = useState({ x: -100, y: -100 });
-  const [isPointer, setIsPointer] = useState(false);
   const [enabled, setEnabled] = useState(false);
+  const ringRef = useRef<HTMLDivElement | null>(null);
+  const dotRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     // Only enable custom cursor if fine pointer (mouse) is detected
@@ -15,35 +13,55 @@ export default function CustomCursor() {
     if (!mediaQuery.matches) return;
 
     setEnabled(true);
+  }, []);
+
+  useEffect(() => {
+    if (!enabled) return;
+
+    const ring = ringRef.current;
+    const dot = dotRef.current;
+    if (!ring || !dot) return;
+
+    const target = { x: -100, y: -100 };
+    const trail = { x: -100, y: -100 };
+    let isPointer = false;
+    let rafId = 0;
+
+    const applyRingSize = () => {
+      const size = isPointer ? 44 : 28;
+      ring.style.width = `${size}px`;
+      ring.style.height = `${size}px`;
+    };
+    applyRingSize();
 
     const onMouseMove = (e: MouseEvent) => {
-      setPosition({ x: e.clientX, y: e.clientY });
+      target.x = e.clientX;
+      target.y = e.clientY;
+      dot.style.transform = `translate3d(${e.clientX - 5}px, ${e.clientY - 5}px, 0)`;
 
       // Check if hovering interactive element
-      const target = e.target as HTMLElement | null;
-      if (
-        target &&
-        (target.tagName === "BUTTON" ||
-          target.tagName === "A" ||
-          target.closest("button") ||
-          target.closest("a") ||
-          target.classList.contains("interactive-cursor"))
-      ) {
-        setIsPointer(true);
-      } else {
-        setIsPointer(false);
+      const el = e.target as HTMLElement | null;
+      const nextPointer = Boolean(
+        el &&
+          (el.tagName === "BUTTON" ||
+            el.tagName === "A" ||
+            el.closest("button") ||
+            el.closest("a") ||
+            el.classList.contains("interactive-cursor"))
+      );
+      if (nextPointer !== isPointer) {
+        isPointer = nextPointer;
+        applyRingSize();
       }
     };
 
-    window.addEventListener("mousemove", onMouseMove);
+    window.addEventListener("mousemove", onMouseMove, { passive: true });
 
-    // Smooth trailing ring
-    let rafId: number;
     const updateTrail = () => {
-      setTrailingPos((prev) => ({
-        x: prev.x + (position.x - prev.x) * 0.22,
-        y: prev.y + (position.y - prev.y) * 0.22,
-      }));
+      trail.x += (target.x - trail.x) * 0.22;
+      trail.y += (target.y - trail.y) * 0.22;
+      const half = (isPointer ? 44 : 28) / 2;
+      ring.style.transform = `translate3d(${trail.x - half}px, ${trail.y - half}px, 0)`;
       rafId = requestAnimationFrame(updateTrail);
     };
     rafId = requestAnimationFrame(updateTrail);
@@ -52,32 +70,27 @@ export default function CustomCursor() {
       window.removeEventListener("mousemove", onMouseMove);
       cancelAnimationFrame(rafId);
     };
-  }, [position.x, position.y]);
+  }, [enabled]);
 
   if (!enabled) return null;
 
   return (
-    <div className="pointer-events-none fixed inset-0 z-50">
+    <div className="pointer-events-none fixed inset-0 z-50 hidden md:block">
       {/* Outer soft pastel ring */}
-      <motion.div
-        className="fixed top-0 left-0 rounded-full border-2 border-[#A8D8F0]/70 bg-[#D9EEFF]/20 backdrop-blur-[1px] pointer-events-none"
+      <div
+        ref={ringRef}
+        className="fixed top-0 left-0 rounded-full border-2 border-[#A8D8F0]/70 bg-[#D9EEFF]/20 pointer-events-none will-change-transform"
         style={{
-          width: isPointer ? 44 : 28,
-          height: isPointer ? 44 : 28,
-          transform: `translate3d(${trailingPos.x - (isPointer ? 22 : 14)}px, ${
-            trailingPos.y - (isPointer ? 22 : 14)
-          }px, 0)`,
-          transition: "width 0.2s ease, height 0.2s ease, background-color 0.2s ease",
+          width: 28,
+          height: 28,
+          transition: "width 0.2s ease, height 0.2s ease",
         }}
       />
       {/* Inner sparkle dot */}
       <div
-        className="fixed top-0 left-0 w-2.5 h-2.5 rounded-full bg-[#326789] pointer-events-none shadow-sm shadow-[#326789]/50"
-        style={{
-          transform: `translate3d(${position.x - 5}px, ${position.y - 5}px, 0)`,
-        }}
+        ref={dotRef}
+        className="fixed top-0 left-0 w-2.5 h-2.5 rounded-full bg-[#326789] pointer-events-none will-change-transform"
       />
     </div>
   );
 }
-

@@ -32,12 +32,12 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm overflow-y-auto">
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm overflow-y-auto pointer-events-auto overscroll-contain">
         <motion.div
           initial={{ opacity: 0, scale: 0.95, y: 15 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 15 }}
-          className="relative w-full max-w-3xl my-8 p-6 sm:p-10 rounded-[32px] bg-white shadow-2xl border border-sky-100 text-[#243B53] max-h-[90vh] overflow-y-auto"
+          className="relative w-full max-w-3xl my-8 p-6 sm:p-10 rounded-[32px] bg-white shadow-2xl border border-sky-100 text-[#243B53] max-h-[90vh] overflow-y-auto overscroll-contain"
         >
           {/* Top Bar with Print & Close */}
           <div className="flex items-center justify-between pb-6 border-b border-sky-100 mb-6">
@@ -112,13 +112,13 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   Digital Marketing Executive — Badrinath Ayurveda Hospital
                 </h4>
                 <span className="text-xs font-semibold text-[#326789]">
-                  January 2026 – Present | Aluva, Ernakulam
+                  January 2026 – Dec 10, 2026 | Aluva, Ernakulam
                 </span>
               </div>
               <ul className="list-disc list-inside text-xs sm:text-sm text-[#243B53]/85 space-y-1.5 mt-2">
                 <li>Managed paid Facebook and Instagram advertising campaigns with precision audience targeting.</li>
                 <li>Created targeted healthcare and wellness ad creatives tailored for prospective patients.</li>
-                <li>Implemented on-page SEO, keyword optimization, and structured search architecture.</li>
+                <li>Implemented social media marketing, content optimization, and structured campaign architecture.</li>
                 <li>Monitored CTR, CPC, and conversion funnels to continuously optimize return on ad spend.</li>
                 <li>Managed organic social media content calendars and collaborated with clinical teams.</li>
               </ul>
@@ -135,11 +135,11 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
               <div className="p-3 rounded-xl bg-white border border-sky-100 shadow-xs">
                 <p className="font-bold text-[#326789] mb-1">Performance Marketing</p>
-                <p className="text-[#243B53]/80">Meta Ads, Google Ads, YouTube Ads, Campaign Budgeting, ROAS Optimization</p>
+                <p className="text-[#243B53]/80">Meta Ads, YouTube Ads, Campaign Budgeting, ROAS Optimization</p>
               </div>
               <div className="p-3 rounded-xl bg-white border border-sky-100 shadow-xs">
-                <p className="font-bold text-[#326789] mb-1">SEO &amp; Organic Growth</p>
-                <p className="text-[#243B53]/80">Keyword Research, On-Page SEO, Off-Page SEO, Local SEO, Backlink Strategies</p>
+                <p className="font-bold text-[#326789] mb-1">SMM &amp; Organic Growth</p>
+                <p className="text-[#243B53]/80">Social Media Strategy, Content Calendars, Community Management, Trend Research</p>
               </div>
               <div className="p-3 rounded-xl bg-white border border-sky-100 shadow-xs">
                 <p className="font-bold text-[#326789] mb-1">Lead Generation &amp; Funnels</p>

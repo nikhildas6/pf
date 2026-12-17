@@ -13,10 +13,10 @@ import { soundManager } from "./SoundEffects";
 
 export default function EducationSection() {
   return (
-    <section id="education" className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="education" className="relative py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -43,7 +43,7 @@ export default function EducationSection() {
         </div>
 
         {/* 2 Floating Certificate / Degree Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {/* Card 1: Professional Certification */}
           <motion.div
             initial={{ opacity: 0, y: 25 }}
@@ -80,12 +80,12 @@ export default function EducationSection() {
             <div className="p-4 rounded-2xl bg-[#EAF6FF]/70 border border-sky-100/80 mb-6">
               <p className="text-xs sm:text-sm text-[#243B53]/85 leading-relaxed">
                 Comprehensive training covering AI-powered marketing automation, programmatic campaign optimization,
-                predictive audience modeling, search engine optimization algorithms, and multi-channel attribution.
+                predictive audience modeling, social media algorithms, and multi-channel attribution.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-2 pt-2 border-t border-sky-100">
-              {["AI in Marketing", "Meta & Google Ads", "Data Analytics", "Campaign Architecture"].map((badge) => (
+              {["AI in Marketing", "Meta Ads", "Data Analytics", "Campaign Architecture"].map((badge) => (
                 <span
                   key={badge}
                   className="px-3 py-1 rounded-xl bg-white text-[11px] font-semibold text-[#243B53] border border-sky-100 shadow-xs"

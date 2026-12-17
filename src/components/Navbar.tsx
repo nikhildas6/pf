@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Sparkles, Menu, X, Volume2, VolumeX, Send, FileText } from "lucide-react";
+import { Sparkles, Menu, X, Send, FileText } from "lucide-react";
 import { soundManager } from "./SoundEffects";
 import ResumeModal from "./ResumeModal";
 
@@ -17,7 +17,6 @@ const navLinks = [
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [soundEnabled, setSoundEnabled] = useState(true);
   const [activeSection, setActiveSection] = useState("hero");
   const [resumeOpen, setResumeOpen] = useState(false);
 
@@ -43,15 +42,6 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const toggleSound = () => {
-    const nextState = !soundEnabled;
-    setSoundEnabled(nextState);
-    soundManager.enabled = nextState;
-    if (nextState) {
-      soundManager.playChime("pop");
-    }
-  };
 
   const handleLinkClick = (_href?: string) => {
     soundManager.playChime("pop");
@@ -110,20 +100,6 @@ export default function Navbar() {
 
         {/* Right CTA & Sound Controls */}
         <div className="flex items-center gap-2">
-          {/* Sound Toggle */}
-          <button
-            onClick={toggleSound}
-            aria-label="Toggle Sound Effects"
-            className="w-10 h-10 rounded-full glass-nav flex items-center justify-center text-[#326789] hover:bg-[#D9EEFF]/60 transition-colors shadow-sm"
-            title={soundEnabled ? "Mute interactive chimes" : "Enable interactive chimes"}
-          >
-            {soundEnabled ? (
-              <Volume2 className="w-4 h-4 text-sky-600" />
-            ) : (
-              <VolumeX className="w-4 h-4 text-slate-400" />
-            )}
-          </button>
-
           {/* View CV Button */}
           <button
             onClick={() => {

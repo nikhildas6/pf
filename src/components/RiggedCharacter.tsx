@@ -73,23 +73,23 @@ export default function RiggedCharacter({
           />
 
           {/* Glasses Sparkle Reflection Accent */}
-          <div className="absolute top-[22%] right-[32%] w-2 h-2 rounded-full bg-white/75 blur-[0.8px] animate-twinkle pointer-events-none" />
+          <div className="absolute top-[22%] right-[32%] w-2 h-2 rounded-full bg-white/75 blur-[0.8px] pointer-events-none" />
 
           {/* Milestone Reaction Gestures */}
           {pose === "wave" ? (
-            <div className="absolute top-10 -right-2 z-30 animate-hair-sway">
+            <div className="absolute top-10 -right-2 z-30">
               <span className="text-2xl select-none filter drop-shadow-md">👋</span>
             </div>
           ) : pose === "point" ? (
-            <div className="absolute top-14 -right-3 z-30 animate-bounce">
+            <div className="absolute top-14 -right-3 z-30">
               <span className="text-2xl select-none filter drop-shadow-md">👉</span>
             </div>
           ) : pose === "inspect" ? (
-            <div className="absolute top-14 -right-3 z-30 animate-spin-slow">
+            <div className="absolute top-14 -right-3 z-30">
               <span className="text-2xl select-none filter drop-shadow-md">🔍</span>
             </div>
           ) : pose === "celebrate" ? (
-            <div className="absolute -top-3 left-1/2 -translate-x-1/2 z-30 animate-gentle-bounce">
+            <div className="absolute -top-3 left-1/2 -translate-x-1/2 z-30">
               <span className="text-2xl select-none filter drop-shadow-md">🎓</span>
             </div>
           ) : null}

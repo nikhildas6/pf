@@ -18,10 +18,10 @@ export default function ProjectsSection() {
   const [deviceMode, setDeviceMode] = useState<"desktop" | "mobile">("desktop");
 
   return (
-    <section id="projects" className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="projects" className="relative py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -43,7 +43,7 @@ export default function ProjectsSection() {
           </motion.h2>
 
           <p className="text-base sm:text-lg text-[#243B53]/80">
-            Real projects blending web design, search engine optimization, and measurable user analytics.
+            Real projects blending web design, social media marketing, and measurable user analytics.
           </p>
         </div>
 
@@ -52,7 +52,7 @@ export default function ProjectsSection() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="p-8 sm:p-12 rounded-[36px] glass-card border border-white/95 shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
+          className="p-6 sm:p-8 rounded-[32px] glass-card border border-white/95 shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
         >
           {/* Left Column: Interactive Browser Preview Mockup */}
           <div className="lg:col-span-7 flex flex-col">
@@ -104,67 +104,42 @@ export default function ProjectsSection() {
                 </div>
               </div>
 
-              {/* Website Preview Canvas (Responsive to Desktop / Mobile Switcher) */}
+              {/* Live Website Preview Canvas (Responsive to Desktop / Mobile Switcher) */}
               <div
-                className={`relative transition-all duration-500 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 p-6 sm:p-8 flex flex-col justify-between text-white overflow-hidden group ${
+                className={`relative transition-all duration-500 bg-[#EAF6FF] overflow-hidden ${
                   deviceMode === "mobile"
                     ? "max-w-[280px] mx-auto my-6 rounded-[28px] border-4 border-slate-700 shadow-2xl aspect-[9/16]"
                     : "aspect-[16/10]"
                 }`}
               >
-                {/* Background ambient lighting */}
-                <div className="absolute top-0 right-0 w-64 h-64 bg-sky-500/20 rounded-full blur-3xl pointer-events-none" />
-                <div className="absolute bottom-0 left-0 w-64 h-64 bg-violet-500/20 rounded-full blur-3xl pointer-events-none" />
+                <iframe
+                  src={projectUrl}
+                  title="Zara Portfolio — Live Website"
+                  loading="lazy"
+                  className="absolute inset-0 w-full h-full border-0 bg-white"
+                  allowFullScreen
+                />
+              </div>
 
-                {/* Simulated Web Nav */}
-                <div className="relative z-10 flex items-center justify-between border-b border-white/10 pb-4">
-                  <div className="flex items-center gap-2 font-display font-bold text-lg text-sky-200 tracking-wider">
-                    <span className="w-2.5 h-2.5 rounded-full bg-sky-400" />
-                    ZARA PORTFOLIO
-                  </div>
-                  <div className="hidden sm:flex items-center gap-4 text-xs text-white/70">
-                    <span>Home</span>
-                    <span>Portfolio</span>
-                    <span>About</span>
-                    <span className="px-2.5 py-1 rounded-full bg-sky-500/30 text-sky-200 border border-sky-400/30">
-                      Contact
-                    </span>
-                  </div>
-                </div>
-
-                {/* Simulated Web Hero Content */}
-                <div className="relative z-10 my-auto py-4">
-                  <span className="inline-block text-[11px] font-bold uppercase tracking-widest text-sky-300 mb-2">
-                    WordPress &amp; SEO Architecture
+              {/* Live Status Bar */}
+              <div className="px-4 py-3 bg-white border-t border-sky-100 flex items-center justify-between text-xs text-[#326789]">
+                <div className="flex items-center gap-3">
+                  <span className="flex items-center gap-1 text-emerald-600 font-semibold">
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
+                    Live Website
                   </span>
-                  <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-display mb-3 text-white">
-                    Modern Creative Portfolio
-                  </h3>
-                  <p className="text-xs sm:text-sm text-white/80 max-w-md line-clamp-2">
-                    Engineered with WordPress, tailored metadata, content hierarchy, and Google Analytics tracking.
-                  </p>
+                  <span className="hidden sm:inline">• Fully Indexed</span>
                 </div>
-
-                {/* Simulated Bottom Stats Bar */}
-                <div className="relative z-10 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-white/70">
-                  <div className="flex items-center gap-3">
-                    <span className="flex items-center gap-1 text-emerald-400">
-                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping" />
-                      Live Website
-                    </span>
-                    <span>• Fully Indexed</span>
-                  </div>
-                  <a
-                    href={projectUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => soundManager.playChime("sparkle")}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white text-[#243B53] font-bold text-xs hover:bg-sky-50 transition-colors shadow-md"
-                  >
-                    <span>Inspect</span>
-                    <ArrowUpRight className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+                <a
+                  href={projectUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => soundManager.playChime("sparkle")}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#326789] text-white font-bold text-xs hover:bg-[#254f6b] transition-colors shadow-md"
+                >
+                  <span>Open in New Tab</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           </div>
@@ -176,7 +151,7 @@ export default function ProjectsSection() {
             </div>
 
             <h3 className="text-2xl sm:text-3xl font-bold text-[#243B53] font-display mb-2">
-              Website Creation &amp; SEO
+              Website Creation &amp; SMM
             </h3>
 
             <p className="text-sm font-semibold text-[#326789] mb-4 flex items-center gap-1">
@@ -193,7 +168,7 @@ export default function ProjectsSection() {
             <div className="flex flex-col gap-3 mb-8">
               {[
                 "Developed a clean, modern WordPress portfolio website",
-                "Implemented rigorous on-page SEO & metadata tags",
+                "Implemented rigorous on-page SMM & metadata tags",
                 "Optimized keywords and content structure for search visibility",
                 "Integrated Google Analytics and social media channels",
                 "Monitored live website traffic, bounce rate, and user engagement",

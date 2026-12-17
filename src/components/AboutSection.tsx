@@ -40,7 +40,7 @@ const highlights = [
     title: "Performance Marketing",
     tagline: "ROI & ROAS Optimization",
     description:
-      "Precision execution across Meta Ads, Google Ads, and YouTube. Continuously tracking CTR, reducing CPC, and maximizing acquisition efficiency.",
+      "Precision execution across Meta Ads and YouTube. Continuously tracking CTR, reducing CPC, and maximizing acquisition efficiency.",
     badge: "Data-Driven",
     color: "from-blue-400 to-sky-600",
     bgTint: "bg-[#D9EEFF]/70",
@@ -48,10 +48,10 @@ const highlights = [
   },
   {
     icon: Search,
-    title: "SEO & Lead Generation",
-    tagline: "Organic Traffic & High-Intent Funnels",
+    title: "SMM & Lead Generation",
+    tagline: "Social Growth & High-Intent Funnels",
     description:
-      "Mastering on-page & off-page SEO, keyword architecture, content structuring, and lead nurturing pipelines that convert visitors into loyal clients.",
+      "Mastering social media marketing, content strategy, community building, and lead nurturing pipelines that convert visitors into loyal clients.",
     badge: "Sustainable Growth",
     color: "from-teal-400 to-emerald-600",
     bgTint: "bg-white/80",
@@ -61,10 +61,10 @@ const highlights = [
 
 export default function AboutSection() {
   return (
-    <section id="about" className="relative py-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section id="about" className="relative py-12 px-4 sm:px-6 lg:px-8 overflow-hidden">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="text-center max-w-2xl mx-auto mb-8">
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -114,7 +114,7 @@ export default function AboutSection() {
         </div>
 
         {/* 4 Highlight Rounded Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 mb-8">
           {highlights.map((item, index) => {
             const Icon = item.icon;
             return (
@@ -126,12 +126,12 @@ export default function AboutSection() {
                 transition={{ delay: index * 0.12 }}
                 whileHover={{ y: -6, transition: { duration: 0.2 } }}
                 onMouseEnter={() => soundManager.playChime("pop")}
-                className={`p-8 rounded-3xl ${item.bgTint} backdrop-blur-md border ${item.borderTint} shadow-lg shadow-sky-950/5 relative overflow-hidden group`}
+                className={`p-6 rounded-3xl ${item.bgTint} backdrop-blur-md border ${item.borderTint} shadow-lg shadow-sky-950/5 relative overflow-hidden group`}
               >
                 {/* Background Subtle Gradient Blobs */}
                 <div className="absolute top-0 right-0 w-32 h-32 bg-white/40 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500 pointer-events-none" />
 
-                <div className="flex items-start justify-between mb-6">
+                <div className="flex items-start justify-between mb-4">
                   <div
                     className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${item.color} text-white flex items-center justify-center shadow-md shadow-sky-900/15 group-hover:scale-110 group-hover:rotate-3 transition-transform`}
                   >
@@ -161,7 +161,7 @@ export default function AboutSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="p-8 sm:p-10 rounded-3xl glass-card border border-white/95 shadow-md flex flex-col md:flex-row items-center justify-between gap-8"
+          className="p-6 sm:p-8 rounded-3xl glass-card border border-white/95 shadow-md flex flex-col md:flex-row items-center justify-between gap-6"
         >
           <div className="max-w-md text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EAE4FF] text-[#4f46e5] text-xs font-bold uppercase tracking-wider mb-2">

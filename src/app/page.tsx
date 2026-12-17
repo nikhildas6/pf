@@ -5,7 +5,6 @@ import Preloader from "@/components/Preloader";
 import CustomCursor from "@/components/CustomCursor";
 import FloatingClouds from "@/components/FloatingClouds";
 import Navbar from "@/components/Navbar";
-import CharacterAnimation from "@/components/CharacterAnimation";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
 import JourneySection from "@/components/JourneySection";
@@ -14,6 +13,7 @@ import ProjectsSection from "@/components/ProjectsSection";
 import EducationSection from "@/components/EducationSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 export default function Home() {
   return (
@@ -32,9 +32,6 @@ export default function Home() {
 
       {/* Main Content Layout with Winding Journey Companion */}
       <main className="relative min-h-screen">
-        {/* Signature Feature: Scroll-Driven Character Animation across sections */}
-        <CharacterAnimation />
-
         {/* Section 1 — Hero */}
         <HeroSection />
 
@@ -59,6 +56,9 @@ export default function Home() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Floating WhatsApp Quick Chat Button */}
+      <WhatsAppButton />
     </>
   );
 }

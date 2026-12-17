@@ -39,31 +39,22 @@ export default function Preloader({ onComplete }: { onComplete?: () => void }) {
           {/* Decorative floating cloud background */}
           <div className="relative flex flex-col items-center max-w-sm px-6 text-center">
             {/* Sneha Avatar Circle */}
-            <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ duration: 0.6 }}
-              className="relative w-32 h-32 md:w-36 md:h-36 rounded-full p-1.5 bg-gradient-to-tr from-[#A8D8F0] via-white to-[#EAE4FF] shadow-xl shadow-sky-200/50 mb-6"
-            >
+            <div className="relative w-32 h-32 md:w-36 md:h-36 rounded-full p-1.5 bg-gradient-to-tr from-[#A8D8F0] via-white to-[#EAE4FF] shadow-xl shadow-sky-200/50 mb-6">
               <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-white shadow-inner bg-sky-100">
                 <Image
                   src="/images/sneha-official-cropped.png"
                   alt="Sneha S — Official Animated Digital Marketing Character"
                   fill
                   priority
-                  className="object-contain object-center hover:scale-105 transition-transform duration-500 p-1"
+                  className="object-contain object-center p-1"
                 />
               </div>
 
-              {/* Floating Sparkle Badge */}
-              <motion.div
-                animate={{ rotate: [0, 15, -15, 0], scale: [1, 1.15, 1] }}
-                transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -bottom-1 -right-1 bg-white text-[#326789] p-2 rounded-full shadow-md border border-[#A8D8F0]"
-              >
+              {/* Sparkle Badge */}
+              <div className="absolute -bottom-1 -right-1 bg-white text-[#326789] p-2 rounded-full shadow-md border border-[#A8D8F0]">
                 <Sparkles className="w-4 h-4 text-sky-500 fill-sky-200" />
-              </motion.div>
-            </motion.div>
+              </div>
+            </div>
 
             <motion.h2
               initial={{ opacity: 0, y: 10 }}

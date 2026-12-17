@@ -18,15 +18,14 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sneha-portfolio.vercel.app"),
   title: "Sneha S | Digital Marketing Executive | Portfolio",
   description:
-    "Personal portfolio of Sneha S — Digital Marketing Executive passionate about performance marketing, SEO, creative storytelling, and data-driven growth.",
+    "Personal portfolio of Sneha S — Digital Marketing Executive passionate about performance marketing, SMM, creative storytelling, and data-driven growth.",
   keywords: [
     "Sneha S",
     "Digital Marketing Executive",
     "Performance Marketing",
-    "SEO Specialist",
+    "SMM Specialist",
     "Kerala Digital Marketer",
     "Meta Ads",
-    "Google Ads",
   ],
   authors: [{ name: "Sneha S" }],
   openGraph: {
