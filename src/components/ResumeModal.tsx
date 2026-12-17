@@ -32,7 +32,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-sm overflow-y-auto pointer-events-auto overscroll-contain">
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 overflow-y-auto pointer-events-auto overscroll-contain">
         <motion.div
           initial={{ opacity: 0, scale: 0.95, y: 15 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -42,7 +42,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
           {/* Top Bar with Print & Close */}
           <div className="flex items-center justify-between pb-6 border-b border-sky-100 mb-6">
             <div className="flex items-center gap-2">
-              <span className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="w-3 h-3 rounded-full bg-emerald-500" />
               <span className="text-xs font-bold uppercase tracking-wider text-[#326789]">
                 Verified Professional Resume
               </span>

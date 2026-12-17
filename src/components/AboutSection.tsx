@@ -124,16 +124,15 @@ export default function AboutSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.12 }}
-                whileHover={{ y: -6, transition: { duration: 0.2 } }}
                 onMouseEnter={() => soundManager.playChime("pop")}
-                className={`p-6 rounded-3xl ${item.bgTint} backdrop-blur-md border ${item.borderTint} shadow-lg shadow-sky-950/5 relative overflow-hidden group`}
+                className={`p-6 rounded-3xl ${item.bgTint} border ${item.borderTint} shadow-lg shadow-sky-950/5 relative overflow-hidden group`}
               >
                 {/* Background Subtle Gradient Blobs */}
-                <div className="absolute top-0 right-0 w-32 h-32 bg-white/40 rounded-full blur-2xl group-hover:scale-125 transition-transform duration-500 pointer-events-none" />
+                <div className="absolute top-0 right-0 w-32 h-32 bg-white/40 rounded-full pointer-events-none" />
 
                 <div className="flex items-start justify-between mb-4">
                   <div
-                    className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${item.color} text-white flex items-center justify-center shadow-md shadow-sky-900/15 group-hover:scale-110 group-hover:rotate-3 transition-transform`}
+                    className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${item.color} text-white flex items-center justify-center shadow-md shadow-sky-900/15`}
                   >
                     <Icon className="w-7 h-7" />
                   </div>

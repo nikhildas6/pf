@@ -35,7 +35,7 @@ export default function RiggedCharacter({
       {/* Speech Bubble (counter-transformed so text is always right-side up) */}
       {speechText && (
         <div
-          className="absolute -top-14 left-1/2 -translate-x-1/2 px-3.5 py-1.5 rounded-2xl bg-white/95 backdrop-blur-md shadow-xl border border-sky-100 text-xs font-bold text-[#243B53] whitespace-nowrap z-40 select-none"
+          className="absolute -top-14 left-1/2 -translate-x-1/2 px-3.5 py-1.5 rounded-2xl bg-white/95 shadow-xl border border-sky-100 text-xs font-bold text-[#243B53] whitespace-nowrap z-40 select-none"
           style={{
             transform: `translateX(-50%) scaleX(${direction})`,
           }}

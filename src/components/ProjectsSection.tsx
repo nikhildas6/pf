@@ -125,7 +125,7 @@ export default function ProjectsSection() {
               <div className="px-4 py-3 bg-white border-t border-sky-100 flex items-center justify-between text-xs text-[#326789]">
                 <div className="flex items-center gap-3">
                   <span className="flex items-center gap-1 text-emerald-600 font-semibold">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                     Live Website
                   </span>
                   <span className="hidden sm:inline">• Fully Indexed</span>
@@ -186,7 +186,7 @@ export default function ProjectsSection() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundManager.playChime("success")}
-              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#326789] hover:bg-[#254f6b] text-white font-bold text-sm shadow-lg shadow-[#326789]/25 hover:shadow-xl hover:shadow-[#326789]/35 transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer self-start"
+              className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#326789] hover:bg-[#254f6b] text-white font-bold text-sm shadow-lg shadow-[#326789]/25 transition-colors cursor-pointer self-start"
             >
               <span>Visit Live Website</span>
               <ExternalLink className="w-4 h-4" />

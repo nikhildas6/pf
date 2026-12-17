@@ -54,7 +54,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${jakarta.variable} ${outfit.variable} scroll-smooth`}
+      className={`${jakarta.variable} ${outfit.variable}`}
     >
       <body className="font-sans bg-[#EAF6FF] text-[#243B53] antialiased selection:bg-[#A8D8F0] selection:text-[#243B53] min-h-screen overflow-x-hidden">
         {children}

@@ -55,9 +55,9 @@ export default function Navbar() {
         <a
           href="#hero"
           onClick={() => handleLinkClick("#hero")}
-          className="flex items-center gap-2.5 px-4 py-2 rounded-full glass-nav hover:shadow-md transition-all group"
+          className="flex items-center gap-2.5 px-4 py-2 rounded-full glass-nav group"
         >
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#A8D8F0] to-[#EAE4FF] flex items-center justify-center text-[#326789] group-hover:rotate-12 transition-transform shadow-sm">
+          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#A8D8F0] to-[#EAE4FF] flex items-center justify-center text-[#326789] shadow-sm">
             <Sparkles className="w-4 h-4 fill-[#A8D8F0]" />
           </div>
           <div>
@@ -79,7 +79,7 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => handleLinkClick(link.href)}
-                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-all ${
+                className={`relative px-4 py-2 text-sm font-medium rounded-full transition-colors ${
                   isActive
                     ? "text-[#326789] font-semibold"
                     : "text-[#243B53]/80 hover:text-[#326789] hover:bg-[#D9EEFF]/40"
@@ -106,7 +106,7 @@ export default function Navbar() {
               soundManager.playChime("pop");
               setResumeOpen(true);
             }}
-            className="hidden lg:inline-flex items-center gap-1.5 px-4 py-2 rounded-full glass-card hover:bg-white text-[#326789] text-sm font-semibold border border-sky-200 hover:border-sky-300 shadow-sm transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+            className="hidden lg:inline-flex items-center gap-1.5 px-4 py-2 rounded-full glass-card hover:bg-white text-[#326789] text-sm font-semibold border border-sky-200 hover:border-sky-300 shadow-sm transition-colors cursor-pointer"
             title="View & Download Sneha's Resume"
           >
             <FileText className="w-3.5 h-3.5" />
@@ -117,7 +117,7 @@ export default function Navbar() {
           <a
             href="#contact"
             onClick={() => handleLinkClick("#contact")}
-            className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#326789] hover:bg-[#254f6b] text-white text-sm font-semibold shadow-md shadow-[#326789]/20 hover:shadow-lg hover:shadow-[#326789]/30 transition-all transform hover:-translate-y-0.5 active:translate-y-0"
+            className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#326789] hover:bg-[#254f6b] text-white text-sm font-semibold shadow-md shadow-[#326789]/20 transition-colors"
           >
             <span>Let&apos;s Connect</span>
             <Send className="w-3.5 h-3.5" />

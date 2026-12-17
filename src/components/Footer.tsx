@@ -44,7 +44,7 @@ export default function Footer() {
           <button
             onClick={scrollToTop}
             aria-label="Back to top"
-            className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-[#326789] hover:bg-white hover:scale-105 transition-all shadow-sm"
+            className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-[#326789] hover:bg-white transition-colors shadow-sm"
             title="Back to top"
           >
             <ArrowUp className="w-4 h-4" />

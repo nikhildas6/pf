@@ -165,14 +165,13 @@ export default function SkillsSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
-                whileHover={{ y: -5 }}
                 className="p-8 rounded-[32px] glass-card border border-white/95 shadow-lg relative overflow-hidden group"
               >
                 {/* Header */}
                 <div className="flex items-start justify-between mb-6">
                   <div className="flex items-center gap-4">
                     <div
-                      className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${category.accentColor} text-white flex items-center justify-center shadow-md shadow-sky-950/10 group-hover:scale-105 transition-transform`}
+                      className={`w-14 h-14 rounded-2xl bg-gradient-to-tr ${category.accentColor} text-white flex items-center justify-center shadow-md shadow-sky-950/10`}
                     >
                       <Icon className="w-7 h-7" />
                     </div>

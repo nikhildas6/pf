@@ -23,7 +23,7 @@ export default function FloatingClouds() {
 
       {/* Floating Cloud 1 - Top Left */}
       <div
-        className="absolute top-[8%] left-[4%] opacity-60 animate-float-slow will-change-transform"
+        className="absolute top-[8%] left-[4%] opacity-60"
         style={{ animationDelay: "0s" }}
       >
         <CloudShape width={140} height={70} color="#FFFFFF" opacity={0.85} />
@@ -31,7 +31,7 @@ export default function FloatingClouds() {
 
       {/* Floating Cloud 2 - Top Right */}
       <div
-        className="absolute top-[18%] right-[8%] opacity-70 animate-float-delayed will-change-transform"
+        className="absolute top-[18%] right-[8%] opacity-70"
         style={{ animationDelay: "1s" }}
       >
         <CloudShape width={210} height={95} color="#FFFFFF" opacity={0.9} />
@@ -39,7 +39,7 @@ export default function FloatingClouds() {
 
       {/* Floating Cloud 3 - Mid Left */}
       <div
-        className="absolute top-[45%] left-[2%] opacity-50 animate-float-slow will-change-transform"
+        className="absolute top-[45%] left-[2%] opacity-50"
         style={{ animationDelay: "3s", animationDuration: "18s" }}
       >
         <CloudShape width={180} height={80} color="#FFFFFF" opacity={0.75} />
@@ -47,7 +47,7 @@ export default function FloatingClouds() {
 
       {/* Floating Cloud 4 - Mid Right */}
       <div
-        className="absolute top-[68%] right-[4%] opacity-65 animate-float-delayed will-change-transform"
+        className="absolute top-[68%] right-[4%] opacity-65"
         style={{ animationDelay: "2s", animationDuration: "14s" }}
       >
         <CloudShape width={240} height={105} color="#FFFFFF" opacity={0.88} />
@@ -55,7 +55,7 @@ export default function FloatingClouds() {
 
       {/* Floating Cloud 5 - Bottom Left */}
       <div
-        className="absolute top-[88%] left-[6%] opacity-60 animate-float-slow will-change-transform"
+        className="absolute top-[88%] left-[6%] opacity-60"
         style={{ animationDelay: "0.5s", animationDuration: "15s" }}
       >
         <CloudShape width={160} height={75} color="#FFFFFF" opacity={0.85} />
@@ -65,7 +65,7 @@ export default function FloatingClouds() {
       {stars.map((star, idx) => (
         <div
           key={idx}
-          className="absolute text-[#A8D8F0] animate-twinkle will-change-transform"
+          className="absolute text-[#A8D8F0]"
           style={{
             top: star.top,
             left: star.left,

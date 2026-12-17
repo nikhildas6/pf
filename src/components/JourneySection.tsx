@@ -101,7 +101,7 @@ export default function JourneySection() {
                 </div>
                 <div>
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold mb-2">
-                    <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="w-2 h-2 rounded-full bg-emerald-500" />
                     <span>Present Role</span>
                   </div>
                   <h3 className="text-2xl sm:text-3xl font-bold text-[#243B53] font-display">
@@ -153,9 +153,8 @@ export default function JourneySection() {
                       whileInView={{ opacity: 1, y: 0 }}
                       viewport={{ once: true }}
                       transition={{ delay: i * 0.08 }}
-                      whileHover={{ y: -4 }}
                       onMouseEnter={() => soundManager.playChime("pop")}
-                      className="p-5 rounded-2xl bg-white/85 hover:bg-white border border-sky-100 shadow-sm hover:shadow-md transition-all group"
+                      className="p-5 rounded-2xl bg-white/90 border border-sky-100 shadow-sm group"
                     >
                       <div className="flex items-center justify-between mb-3">
                         <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#326789] flex items-center justify-center group-hover:bg-[#326789] group-hover:text-white transition-colors">

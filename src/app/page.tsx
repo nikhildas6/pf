@@ -2,7 +2,6 @@
 
 import React from "react";
 import Preloader from "@/components/Preloader";
-import CustomCursor from "@/components/CustomCursor";
 import FloatingClouds from "@/components/FloatingClouds";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
@@ -20,9 +19,6 @@ export default function Home() {
     <>
       {/* Whimsical Pastel Preloader */}
       <Preloader />
-
-      {/* Custom Desktop Star & Glow Cursor */}
-      <CustomCursor />
 
       {/* Floating Pastel Clouds & Stars Ambient Layer */}
       <FloatingClouds />

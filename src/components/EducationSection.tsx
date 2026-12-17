@@ -49,13 +49,12 @@ export default function EducationSection() {
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            whileHover={{ y: -6 }}
             onMouseEnter={() => soundManager.playChime("pop")}
             className="p-8 sm:p-10 rounded-[32px] glass-card border border-white/95 shadow-xl relative overflow-hidden group"
           >
             {/* Top Certificate Ribbon */}
             <div className="flex items-start justify-between mb-8">
-              <div className="w-16 h-16 rounded-3xl bg-gradient-to-tr from-sky-400 to-[#326789] text-white flex items-center justify-center shadow-lg shadow-sky-950/15 group-hover:rotate-6 transition-transform">
+              <div className="w-16 h-16 rounded-3xl bg-gradient-to-tr from-sky-400 to-[#326789] text-white flex items-center justify-center shadow-lg shadow-sky-950/15">
                 <Award className="w-8 h-8" />
               </div>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-50 text-[#326789] text-xs font-bold border border-sky-200">
@@ -102,13 +101,12 @@ export default function EducationSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.15 }}
-            whileHover={{ y: -6 }}
             onMouseEnter={() => soundManager.playChime("pop")}
             className="p-8 sm:p-10 rounded-[32px] glass-card-lavender border border-white/95 shadow-xl relative overflow-hidden group"
           >
             {/* Top Degree Ribbon */}
             <div className="flex items-start justify-between mb-8">
-              <div className="w-16 h-16 rounded-3xl bg-gradient-to-tr from-violet-500 to-indigo-700 text-white flex items-center justify-center shadow-lg shadow-violet-950/15 group-hover:rotate-6 transition-transform">
+              <div className="w-16 h-16 rounded-3xl bg-gradient-to-tr from-violet-500 to-indigo-700 text-white flex items-center justify-center shadow-lg shadow-violet-950/15">
                 <GraduationCap className="w-8 h-8" />
               </div>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-violet-700 text-xs font-bold border border-violet-200">
