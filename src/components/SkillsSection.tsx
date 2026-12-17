@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
 import {
   TrendingUp,
   Search,
@@ -96,25 +95,18 @@ export default function SkillsSection() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-sky-100 text-[#326789] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm"
           >
             <Sparkles className="w-3.5 h-3.5 text-sky-500 fill-sky-200" />
             <span>Core Competencies</span>
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
+          <h2
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#243B53] font-display tracking-tight mb-4"
           >
             Things I Love Working With
-          </motion.h2>
+          </h2>
 
           <p className="text-base sm:text-lg text-[#243B53]/80">
             A balanced marketing toolkit blending paid performance, organic reach, conversion funnels, and compelling visuals.
@@ -159,12 +151,8 @@ export default function SkillsSection() {
           {filteredCategories.map((category, idx) => {
             const Icon = category.icon;
             return (
-              <motion.div
+              <div
                 key={category.id}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: idx * 0.1 }}
                 className="p-8 rounded-[32px] glass-card border border-white/95 shadow-lg relative overflow-hidden group"
               >
                 {/* Header */}
@@ -211,16 +199,13 @@ export default function SkillsSection() {
                     </div>
                   ))}
                 </div>
-              </motion.div>
+              </div>
             );
           })}
         </div>
 
         {/* Sneha's 4-Step Campaign Execution Blueprint */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
           className="mt-8 p-6 sm:p-8 rounded-[32px] glass-card border border-white/95 shadow-xl relative overflow-hidden"
         >
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
@@ -287,7 +272,7 @@ export default function SkillsSection() {
               </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

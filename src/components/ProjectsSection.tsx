@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion } from "framer-motion";
 import {
   ExternalLink,
   Globe,
@@ -22,25 +21,18 @@ export default function ProjectsSection() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-8">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-sky-100 text-[#326789] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm"
           >
             <Sparkles className="w-3.5 h-3.5 text-sky-500 fill-sky-200" />
             <span>Featured Case Study</span>
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
+          <h2
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#243B53] font-display tracking-tight mb-4"
           >
             Little Things I&apos;ve Created
-          </motion.h2>
+          </h2>
 
           <p className="text-base sm:text-lg text-[#243B53]/80">
             Real projects blending web design, social media marketing, and measurable user analytics.
@@ -48,10 +40,7 @@ export default function ProjectsSection() {
         </div>
 
         {/* Featured Project Showcase Card */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
           className="p-6 sm:p-8 rounded-[32px] glass-card border border-white/95 shadow-xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
         >
           {/* Left Column: Interactive Browser Preview Mockup */}
@@ -192,7 +181,7 @@ export default function ProjectsSection() {
               <ExternalLink className="w-4 h-4" />
             </a>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

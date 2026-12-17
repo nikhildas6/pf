@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
 import {
   Briefcase,
   Calculator,
@@ -65,32 +64,21 @@ export default function AboutSection() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-8">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-sky-100 text-[#326789] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm"
           >
             <Sparkles className="w-3.5 h-3.5 text-sky-500 fill-sky-200" />
             <span>My Core Foundation</span>
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
+          <h2
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#243B53] font-display tracking-tight mb-6"
           >
             A Little About Me
-          </motion.h2>
+          </h2>
 
           {/* Core Philosophy Quote with Sneha's Real Photo */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
+          <div
             className="relative p-6 sm:p-8 rounded-3xl glass-card border border-white/95 shadow-md"
           >
             <div className="flex flex-col sm:flex-row items-center gap-5 text-left">
@@ -110,7 +98,7 @@ export default function AboutSection() {
                 </p>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
 
         {/* 4 Highlight Rounded Cards */}
@@ -118,12 +106,8 @@ export default function AboutSection() {
           {highlights.map((item, index) => {
             const Icon = item.icon;
             return (
-              <motion.div
+              <div
                 key={item.title}
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.12 }}
                 onMouseEnter={() => soundManager.playChime("pop")}
                 className={`p-6 rounded-3xl ${item.bgTint} border ${item.borderTint} shadow-lg shadow-sky-950/5 relative overflow-hidden group`}
               >
@@ -150,16 +134,13 @@ export default function AboutSection() {
                 <p className="text-sm sm:text-base text-[#243B53]/85 leading-relaxed">
                   {item.description}
                 </p>
-              </motion.div>
+              </div>
             );
           })}
         </div>
 
         {/* Creative + Analytical Synergy Card */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+        <div
           className="p-6 sm:p-8 rounded-3xl glass-card border border-white/95 shadow-md flex flex-col md:flex-row items-center justify-between gap-6"
         >
           <div className="max-w-md text-left">
@@ -187,7 +168,7 @@ export default function AboutSection() {
               <span className="text-xs font-medium text-[#243B53]/75">Creative Storytelling</span>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

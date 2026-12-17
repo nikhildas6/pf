@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
 import {
   Building2,
   Calendar,
@@ -59,25 +58,18 @@ export default function JourneySection() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-8">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-sky-100 text-[#326789] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm"
           >
             <Calendar className="w-3.5 h-3.5 text-sky-500" />
             <span>Professional Experience</span>
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
+          <h2
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#243B53] font-display tracking-tight mb-4"
           >
             My Journey
-          </motion.h2>
+          </h2>
 
           <p className="text-base sm:text-lg text-[#243B53]/80">
             Following my path through dynamic digital marketing challenges and real-world brand impact.
@@ -87,10 +79,7 @@ export default function JourneySection() {
         {/* Timeline Showcase Card */}
         <div className="relative">
           {/* Main Experience Card */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="p-8 sm:p-12 rounded-[36px] glass-card border border-white/95 shadow-xl relative overflow-hidden"
           >
             {/* Top Header with Role & Company */}
@@ -147,12 +136,8 @@ export default function JourneySection() {
                 {responsibilities.map((resp, i) => {
                   const Icon = resp.icon;
                   return (
-                    <motion.div
+                    <div
                       key={resp.title}
-                      initial={{ opacity: 0, y: 15 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ delay: i * 0.08 }}
                       onMouseEnter={() => soundManager.playChime("pop")}
                       className="p-5 rounded-2xl bg-white/90 border border-sky-100 shadow-sm group"
                     >
@@ -170,12 +155,12 @@ export default function JourneySection() {
                       <p className="text-xs sm:text-sm text-[#243B53]/80 leading-relaxed">
                         {resp.description}
                       </p>
-                    </motion.div>
+                    </div>
                   );
                 })}
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

@@ -21,25 +21,32 @@ export default function Navbar() {
   const [resumeOpen, setResumeOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      // Detect active section
-      const sections = ["hero", "about", "journey", "skills", "projects", "education", "contact"];
-      const scrollPos = window.scrollY + 200;
+    const sections = ["hero", "about", "journey", "skills", "projects", "education", "contact"];
+    let ticking = false;
 
+    const updateActiveSection = () => {
+      ticking = false;
+      const scrollPos = window.scrollY + 200;
       for (const sectionId of sections) {
         const el = document.getElementById(sectionId);
         if (el) {
           const top = el.offsetTop;
           const height = el.offsetHeight;
           if (scrollPos >= top && scrollPos < top + height) {
-            setActiveSection(sectionId);
+            setActiveSection((prev) => (prev === sectionId ? prev : sectionId));
             break;
           }
         }
       }
     };
 
-    window.addEventListener("scroll", handleScroll);
+    const handleScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(updateActiveSection);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 

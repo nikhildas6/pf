@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
 import {
   GraduationCap,
   Award,
@@ -17,25 +16,18 @@ export default function EducationSection() {
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-8">
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-sky-100 text-[#326789] text-xs font-bold uppercase tracking-wider mb-4 shadow-sm"
           >
             <Award className="w-3.5 h-3.5 text-sky-500 fill-sky-200" />
             <span>Academic &amp; Professional Growth</span>
-          </motion.div>
+          </div>
 
-          <motion.h2
-            initial={{ opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.1 }}
+          <h2
             className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#243B53] font-display tracking-tight mb-4"
           >
             Certifications &amp; Education
-          </motion.h2>
+          </h2>
 
           <p className="text-base sm:text-lg text-[#243B53]/80">
             Formally trained in artificial intelligence applications in digital marketing, grounded in pure mathematical sciences.
@@ -45,10 +37,7 @@ export default function EducationSection() {
         {/* 2 Floating Certificate / Degree Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {/* Card 1: Professional Certification */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+          <div
             onMouseEnter={() => soundManager.playChime("pop")}
             className="p-8 sm:p-10 rounded-[32px] glass-card border border-white/95 shadow-xl relative overflow-hidden group"
           >
@@ -93,14 +82,10 @@ export default function EducationSection() {
                 </span>
               ))}
             </div>
-          </motion.div>
+          </div>
 
           {/* Card 2: Degree Education */}
-          <motion.div
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.15 }}
+          <div
             onMouseEnter={() => soundManager.playChime("pop")}
             className="p-8 sm:p-10 rounded-[32px] glass-card-lavender border border-white/95 shadow-xl relative overflow-hidden group"
           >
@@ -145,7 +130,7 @@ export default function EducationSection() {
                 </span>
               ))}
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>
